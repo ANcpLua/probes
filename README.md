@@ -1,5 +1,8 @@
 # probes
 
+**Moved on 2026-12-27** to [`ANcpLua/claude-skills`, `plugins/ancplua/skills/probes`](https://github.com/ANcpLua/claude-skills/tree/main/plugins/ancplua/skills/probes).
+Work goes on there; this repository is archived and stays as it was that day.
+
 Small tools that tell whether a check, a review, a parser or a claim is right. They come out of real work of coding agents: on 2026-12-24 five readers
 went through old chats and wrote down the clever techniques in them. What several of them had found on their own, and what works outside the
 project it was made for, was built again here, with made-up examples.
